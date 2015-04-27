@@ -21,7 +21,7 @@ Story Planning
 
 Sprint 1 - Week 1 - 4/4 Points
 ------------------------------
-* 1 As a developer I can download a zip file from github that contains a prepackaged virtual environment that enables me to write games for my OS with pygame2.  -Demon_Fox**
+* 1 As a developer I can download a zip file from github that contains a prepackaged virtual environment that enables me to write games for my OS with pygame2.  -Demon_Fox
     * 1 script to produce the virtual ENV for each target OS from any OS
 * 1 As a contributor I can run a script from within pygame2 dev environment that produces a virtualenvironment that I can distribute -AlecksG
 * 1 As a developer I can create a pygame1 surface-like object using the API for pygame.display and use the most common display methods (init, set_mode, set_caption, get_caption, update, flip, get_surface, get_init, toggle_fullscreen) -wkmanire
